@@ -1,0 +1,10 @@
+cle_medicale.key
+modele_medical.bin
+.env
+*.key
+*.bin
+chest_xray/
+__pycache__/
+*.pyc
+dist/
+.DS_Store

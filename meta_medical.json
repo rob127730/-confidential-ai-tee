@@ -1,0 +1,14 @@
+{
+  "hash_modele": "d8e41269c5d125befbab5662708b5e3f619045d981702b0e3445c0ffe20cb5fa",
+  "classes": [
+    "NORMAL",
+    "PNEUMONIA"
+  ],
+  "precision": 88.46,
+  "overhead_chiffrement_ms": 20.52,
+  "overhead_dechiffrement_ms": 20.51,
+  "overhead_inference_pct": 49.25,
+  "temps_inference_sans_ms": 3.43,
+  "temps_inference_avec_ms": 5.12,
+  "vram_utilisee_mo": 72.7
+}

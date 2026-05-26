@@ -1,0 +1,15 @@
+{
+  "precision_globale": 88.46,
+  "f1_macro": 0.8708,
+  "auc_roc": 0.9536,
+  "f1_normal": 0.8286,
+  "f1_pneumonie": 0.913,
+  "sensibilite": 96.92,
+  "specificite": 74.36,
+  "matrice_confusion": {
+    "TP": 378,
+    "TN": 174,
+    "FP": 60,
+    "FN": 12
+  }
+}
